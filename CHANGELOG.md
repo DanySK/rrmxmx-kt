@@ -1,3 +1,28 @@
+## [3.0.3](https://github.com/DanySK/rrmxmx-kt/compare/3.0.2...3.0.3) (2026-12-09)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([#826](https://github.com/DanySK/rrmxmx-kt/issues/826)) ([25d01ac](https://github.com/DanySK/rrmxmx-kt/commit/25d01ac87a7ec1378be923c0f9749409fbf21f43))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#838](https://github.com/DanySK/rrmxmx-kt/issues/838)) ([39f3378](https://github.com/DanySK/rrmxmx-kt/commit/39f337807f2bba92bca18d3fe2d77fc4605d4fd4))
+* **deps:** update gradle to v9.9.2 ([#823](https://github.com/DanySK/rrmxmx-kt/issues/823)) ([9eec4da](https://github.com/DanySK/rrmxmx-kt/commit/9eec4da131932c385b63357b2494a5962908b996))
+* **deps:** update gradle to v9.9.3 ([#828](https://github.com/DanySK/rrmxmx-kt/issues/828)) ([56b81ba](https://github.com/DanySK/rrmxmx-kt/commit/56b81bad2c27bc67a617d023a378ca2f71a24dae))
+* **deps:** update node.js to 26.14 ([#836](https://github.com/DanySK/rrmxmx-kt/issues/836)) ([64f5003](https://github.com/DanySK/rrmxmx-kt/commit/64f50032968336458f2cd882edcfa66988c0b28d))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#840](https://github.com/DanySK/rrmxmx-kt/issues/840)) ([083f98f](https://github.com/DanySK/rrmxmx-kt/commit/083f98fe1a29d53b67101e3d7a2d735e3aba7088))
+* **deps:** update plugin kotlin-qa to v0.98.2 ([#718](https://github.com/DanySK/rrmxmx-kt/issues/718)) ([2b6865a](https://github.com/DanySK/rrmxmx-kt/commit/2b6865a18d28e4ec1b420bef7adc0b1180452d77))
+* **deps:** update plugin kotlin-qa to v0.99.0 ([#721](https://github.com/DanySK/rrmxmx-kt/issues/721)) ([e47f00f](https://github.com/DanySK/rrmxmx-kt/commit/e47f00fc43556f97ca70ad57743fc8f3ab644f25))
+* **deps:** update plugin kotlin-qa to v1 ([#734](https://github.com/DanySK/rrmxmx-kt/issues/734)) ([6d3b65a](https://github.com/DanySK/rrmxmx-kt/commit/6d3b65ac6b3f4e767c2acedc4b1c266cc2a8c030))
+* **deps:** update plugin publishoncentral to v9.3.3 ([#824](https://github.com/DanySK/rrmxmx-kt/issues/824)) ([3f3fb33](https://github.com/DanySK/rrmxmx-kt/commit/3f3fb331fad52c1c92097a37519fe6b103076993))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#832](https://github.com/DanySK/rrmxmx-kt/issues/832)) ([35f6e05](https://github.com/DanySK/rrmxmx-kt/commit/35f6e05d14720ce3838e43d200f19dbf5a4f35bd))
+
+### Documentation
+
+* **deps:** update plugin dokka to v2.3.1 ([#841](https://github.com/DanySK/rrmxmx-kt/issues/841)) ([5c34626](https://github.com/DanySK/rrmxmx-kt/commit/5c3462635fb337eef2750c4e1f6be600922f39cb))
+
+### Build and continuous integration
+
+* depend on task types rather than names ([0e4089a](https://github.com/DanySK/rrmxmx-kt/commit/0e4089ad04aeaf36df710394e61a2a1ab4eeab5f))
+* **deps:** update actions/setup-node action to v7.2.0 ([#830](https://github.com/DanySK/rrmxmx-kt/issues/830)) ([30f1ae9](https://github.com/DanySK/rrmxmx-kt/commit/30f1ae900b88d9f4548c1d38f2f05d8471023752))
+
 ## [3.0.2](https://github.com/DanySK/rrmxmx-kt/compare/3.0.1...3.0.2) (2026-11-19)
 
 ### Dependency updates
