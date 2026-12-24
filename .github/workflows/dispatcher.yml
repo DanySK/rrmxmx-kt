@@ -32,7 +32,7 @@ jobs:
         with:
           fetch-depth: 0
           fetch-tags: true
-      - uses: DanySK/build-check-deploy-gradle-action@4.0.53
+      - uses: DanySK/build-check-deploy-gradle-action@4.0.54
         with:
           build-command: true
           check-command: ./gradlew jvmCheck
